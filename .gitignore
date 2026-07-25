@@ -1,0 +1,15 @@
+# Unreal-generated data
+Intermediate/
+Saved/
+DerivedDataCache/
+HostProject/
+.vs/
+.vscode/
+.idea/
+
+# Installed automatically when Unreal OpenCoder launches.
+Bridge/opencode-unreal-mcp/node_modules/
+
+# Logs and crash output
+*.log
+crashinfo--*/

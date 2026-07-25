@@ -1,0 +1,73 @@
+{
+	"FileVersion": 3,
+	"Version": 3,
+	"VersionName": "0.2.0-linux-cli",
+	"FriendlyName": "Unreal OpenCoder",
+	"Description": "Launches the OpenCode CLI terminal UI for the active Unreal project and connects it to the running editor through a local MCP bridge.",
+	"Category": "AI",
+	"CreatedBy": "1Floki0525",
+	"CreatedByURL": "https://github.com/1Floki0525",
+	"DocsURL": "https://github.com/1Floki0525/Unreal-OpenCoder",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/1Floki0525/Unreal-OpenCoder/issues",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "UnrealOpenCoderCore",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "UnrealOpenCoderLLM",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "UnrealOpenCoderUI",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		},
+		{
+			"Name": "UnrealOpenCoderEngine",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "UnrealOpenCoderActions",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "UnrealOpenCoderBridge",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true
+		},
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true
+		},
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true,
+			"Optional": true
+		},
+		{
+			"Name": "DataValidation",
+			"Enabled": true
+		},
+		{
+			"Name": "GameplayAbilities",
+			"Enabled": true,
+			"Optional": true
+		}
+	]
+}

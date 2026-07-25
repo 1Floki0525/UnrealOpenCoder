@@ -1,0 +1,12 @@
+{
+	"BuildId": "8fe2d788-665a-44c1-9a88-c0c9000489d6",
+	"Modules":
+	{
+		"UnrealOpenCoderActions": "libUnrealEditor-UnrealOpenCoderActions.so",
+		"UnrealOpenCoderBridge": "libUnrealEditor-UnrealOpenCoderBridge.so",
+		"UnrealOpenCoderCore": "libUnrealEditor-UnrealOpenCoderCore.so",
+		"UnrealOpenCoderEngine": "libUnrealEditor-UnrealOpenCoderEngine.so",
+		"UnrealOpenCoderLLM": "libUnrealEditor-UnrealOpenCoderLLM.so",
+		"UnrealOpenCoderUI": "libUnrealEditor-UnrealOpenCoderUI.so"
+	}
+}
